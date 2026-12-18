@@ -1,0 +1,22 @@
+{
+  "appId": "com.sgurivilli.linkwise",
+  "appName": "Linkwise",
+  "webDir": "www",
+  "backgroundColor": "#4f6bed",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#4f6bed",
+    "scrollEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#4f6bed",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DEFAULT"
+    }
+  }
+}
